@@ -1,0 +1,6 @@
+{
+  "Name": "BotTRM",
+  "ProjectType": "Process",
+  "Description": "Bot  para la automatización del cambio de moneda dolar - peso colombiano",
+  "MainFile": "Main.xaml"
+}
